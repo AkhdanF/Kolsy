@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  
+  --color-sky-blue: #60A5FA;
+  --color-yellow-accent: #FACC15;
+  --color-navy-dark: #1E293B;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-navy-dark antialiased;
+  }
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+}
+
+.glass-dark {
+  background: rgba(30, 41, 59, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mesh-bg {
+  background: 
+    radial-gradient(at 0% 0%, #60A5FA 0%, transparent 50%), 
+    radial-gradient(at 100% 0%, #FACC15 0%, transparent 50%), 
+    radial-gradient(at 100% 100%, #60A5FA 0%, transparent 50%), 
+    radial-gradient(at 0% 100%, #1E293B 0%, transparent 50%);
+  filter: opacity(0.3);
+}
+
+@utility hide-scrollbar {
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
